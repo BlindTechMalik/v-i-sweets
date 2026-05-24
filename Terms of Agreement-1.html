@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Agreement - VI Sweets</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#eff6ff', 100: '#dbeafe', 500: '#3b82f6',
+                            600: '#2563eb', 700: '#1d4ed8', 900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :focus-visible { outline: 3px solid #3b82f6; outline-offset: 2px; }
+        body { transition: background-color 0.3s ease, color 0.3s ease; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 dark:bg-gray-950 dark:text-gray-200 font-sans antialiased selection:bg-brand-500 selection:text-white flex flex-col min-h-screen">
+
+    <!-- Simple Header -->
+    <nav class="sticky top-0 z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 shadow-sm">
+        <div class="max-w-4xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="font-extrabold text-2xl tracking-tight text-brand-700 dark:text-brand-500 flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" />
+                </svg>
+                VI Sweets
+            </div>
+            
+            <button id="themeToggle" aria-label="Toggle Dark Mode" class="p-2 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+                <svg class="h-5 w-5 block dark:hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" /></svg>
+                <svg class="h-5 w-5 hidden dark:block" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" /></svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow max-w-4xl mx-auto px-4 py-10 md:py-16 w-full">
+        <header class="mb-12 text-center">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 dark:text-white mb-4 tracking-tight">Terms of Agreement</h1>
+            <div class="inline-block bg-brand-100 dark:bg-brand-900/50 text-brand-700 dark:text-brand-400 font-semibold px-5 py-2 rounded-full text-sm shadow-sm">
+                Last Updated: <span id="dynamicDate">Loading your local time...</span>
+            </div>
+        </header>
+        <div class="bg-white dark:bg-gray-900 rounded-2xl shadow-xl border border-gray-100 dark:border-gray-800 p-6 md:p-12 space-y-10 text-lg leading-relaxed">
+            
+            <section aria-labelledby="terms-1">
+                <h2 id="terms-1" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">1. Acceptance of Terms</h2>
+                <p>By downloading, installing, or using <strong>VI Sweets</strong> ("the App"), you agree to be bound by these Terms of Agreement. VI Sweets is an audio-based gaming hub specifically designed for Visually Impaired (VI) users. If you do not agree to these terms, please uninstall the App immediately.</p>
+            </section>
+
+            <section aria-labelledby="terms-2">
+                <h2 id="terms-2" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">2. License</h2>
+                <p>VI Sweets grants you a personal, non-transferable, non-exclusive, revocable license to use the App on your device solely for personal, non-commercial entertainment purposes. This App includes games such as Blind International Cricket, Blind Temple Run, Bullet Echo, Site Shoot, and Audio Free Fire.</p>
+            </section>
+
+            <section aria-labelledby="terms-3">
+                <h2 id="terms-3" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">3. User Accounts & Profiles</h2>
+                <p>You are responsible for maintaining the accuracy of your display name and profile information. Account registration requires a valid email address. Display name changes after initial setup require Diamonds deducted from your in-app balance as configured by the platform administrator. You may not impersonate other users or create misleading profiles.</p>
+            </section>
+
+            <section aria-labelledby="terms-4">
+                <h2 id="terms-4" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">4. In-App Economy (Gold & Diamonds)</h2>
+                <p>Gold and Diamonds are virtual currencies with no real-world monetary value. They cannot be exchanged for real money or transferred between accounts. Virtual currency is earned through gameplay, daily gifts, and achievements. We reserve the right to adjust economy balances, star pricing, and reward structures at any time. Stars represent social recognition given by other players.</p>
+            </section>
+
+            <section aria-labelledby="terms-5">
+                <h2 id="terms-5" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">5. Live Chat & Social Features</h2>
+                <p>The Live Gamers Chat feature allows real-time communication between players. You must not post offensive, abusive, hateful, or inappropriate content. Admins and developers reserve the right to delete any message at any time. Users may reply to, react to, or report messages. Misuse of chat features may result in account suspension.</p>
+            </section>
+
+            <section aria-labelledby="terms-6">
+                <h2 id="terms-6" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">6. Custom Sound Uploads</h2>
+                <p>Users may upload custom sounds for in-game events (runs, wickets, win/loss). Uploaded sounds must not contain copyrighted material, offensive content, or audio that could harm or disturb other users. We are not responsible for any legal issues arising from user-uploaded sounds.</p>
+            </section>
+
+            <section aria-labelledby="terms-7">
+                <h2 id="terms-7" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">7. Following & Social System</h2>
+                <p>The star/following system allows users to follow other players by giving them stars. Stars cost in-app Diamonds. You may unfollow users at any time. Unfollowing a user removes one star from their count. Notifications are sent when a user unfollows you. Abuse of the star system may result in account restrictions.</p>
+            </section>
+
+            <section aria-labelledby="terms-8">
+                <h2 id="terms-8" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">8. Prohibited Conduct</h2>
+                <p class="mb-4">You may not:</p>
+                <ul class="list-disc pl-6 space-y-2 marker:text-brand-500">
+                    <li>Reverse-engineer or modify the App.</li>
+                    <li>Use automated tools or bots to gain unfair advantages.</li>
+                    <li>Exploit bugs or glitches for economic gain.</li>
+                    <li>Attempt to access other users' profiles or private data.</li>
+                    <li>Harass, bully, or threaten other users through chat or social features.</li>
+                    <li>Upload malicious files or sounds.</li>
+                    <li>Attempt to impersonate admins or developers.</li>
+                </ul>
+            </section>
+
+            <section aria-labelledby="terms-9">
+                <h2 id="terms-9" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">9. Accessibility Commitment</h2>
+                <p>VI Sweets is designed with accessibility as its core principle. We are committed to full compatibility with screen readers (TalkBack), providing audio-first gameplay with text-to-speech (TTS) announcements, stereo sound direction cues, and comprehensive game audio feedback. All games are playable without visual input.</p>
+            </section>
+
+            <section aria-labelledby="terms-10">
+                <h2 id="terms-10" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">10. Firebase & Online Services</h2>
+                <p>This App uses Firebase (by Google) for user authentication, real-time database, cloud storage, and push notifications. By using this App, you agree to Firebase's terms of service. An internet connection is required for online features including Live Chat, leaderboards, and cloud profile sync.</p>
+            </section>
+
+            <section aria-labelledby="terms-11">
+                <h2 id="terms-11" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">11. Limitation of Liability</h2>
+                <p>The App is provided "as is" without warranties of any kind. We are not liable for any damages arising from your use of the App, including but not limited to loss of virtual currency, game progress, or data loss due to device failure or uninstallation.</p>
+            </section>
+
+            <section aria-labelledby="terms-12">
+                <h2 id="terms-12" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">12. Changes to Terms</h2>
+                <p>We may update these Terms at any time without prior notice. Continued use of the App after changes constitutes acceptance of the updated Terms. Major changes will be communicated via in-app notification.</p>
+            </section>
+
+            <section aria-labelledby="terms-13" class="bg-gray-50 dark:bg-gray-800/50 p-6 rounded-xl border border-gray-200 dark:border-gray-700 mt-12">
+                <h2 id="terms-13" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4">13. Contact</h2>
+                <p>For any questions regarding these Terms, please submit a request directly through the App's settings menu.</p>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white dark:bg-gray-950 border-t border-gray-200 dark:border-gray-800 py-8 mt-auto">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <p class="text-gray-500 dark:text-gray-400 text-sm">&copy; <span id="currentYear"></span> VI Sweets. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Theme Setup
+        const htmlElement = document.documentElement;
+        function applyTheme(isDark) {
+            isDark ? htmlElement.classList.add('dark') : htmlElement.classList.remove('dark');
+            localStorage.setItem('color-theme', isDark ? 'dark' : 'light');
+        }
+        if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) { applyTheme(true); } else { applyTheme(false); }
+        document.getElementById('themeToggle').addEventListener('click', () => applyTheme(!htmlElement.classList.contains('dark')));
+
+        // Dynamic Timezone Date & Year
+        document.addEventListener('DOMContentLoaded', () => {
+            const fixedPublishDateUTC = new Date('2026-05-24T12:00:00Z');
+            try {
+                const formatter = new Intl.DateTimeFormat(undefined, { year: 'numeric', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
+                document.getElementById('dynamicDate').textContent = formatter.format(fixedPublishDateUTC);
+            } catch (error) { document.getElementById('dynamicDate').textContent = fixedPublishDateUTC.toLocaleString(); }
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+</html>
+
+
+```
