@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - VI Sweets</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#eff6ff', 100: '#dbeafe', 500: '#3b82f6',
+                            600: '#2563eb', 700: '#1d4ed8', 900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :focus-visible { outline: 3px solid #3b82f6; outline-offset: 2px; }
+        body { transition: background-color 0.3s ease, color 0.3s ease; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 dark:bg-gray-950 dark:text-gray-200 font-sans antialiased selection:bg-brand-500 selection:text-white flex flex-col min-h-screen">
+
+    <!-- Simple Header -->
+    <nav class="sticky top-0 z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 shadow-sm">
+        <div class="max-w-4xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="font-extrabold text-2xl tracking-tight text-brand-700 dark:text-brand-500 flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" />
+                </svg>
+                VI Sweets
+            </div>
+            
+            <button id="themeToggle" aria-label="Toggle Dark Mode" class="p-2 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+                <svg class="h-5 w-5 block dark:hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" /></svg>
+                <svg class="h-5 w-5 hidden dark:block" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" /></svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow max-w-4xl mx-auto px-4 py-10 md:py-16 w-full">
+        <header class="mb-12 text-center">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 dark:text-white mb-4 tracking-tight">Privacy Policy</h1>
+            <div class="inline-block bg-brand-100 dark:bg-brand-900/50 text-brand-700 dark:text-brand-400 font-semibold px-5 py-2 rounded-full text-sm shadow-sm">
+                Last Updated: <span id="dynamicDate">Loading your local time...</span>
+            </div>
+        </header>
+        <div class="bg-white dark:bg-gray-900 rounded-2xl shadow-xl border border-gray-100 dark:border-gray-800 p-6 md:p-12 space-y-10 text-lg leading-relaxed">
+            
+            <section aria-labelledby="privacy-1">
+                <h2 id="privacy-1" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">1. Introduction</h2>
+                <p><strong>VI Sweets</strong> ("we", "our", "the App") respects your privacy. This Privacy Policy explains what data we collect, how we use it, and your rights regarding your personal information. This App is designed for Visually Impaired users and uses Firebase services.</p>
+            </section>
+
+            <section aria-labelledby="privacy-2">
+                <h2 id="privacy-2" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">2. Data We Collect</h2>
+                <ul class="list-disc pl-6 space-y-3 marker:text-brand-500">
+                    <li><strong class="text-gray-900 dark:text-gray-100">Account Data:</strong> Email address, display name, country flag, profile photo.</li>
+                    <li><strong class="text-gray-900 dark:text-gray-100">Game Statistics:</strong> Match results, runs scored, wickets taken, distances, economy rates.</li>
+                    <li><strong class="text-gray-900 dark:text-gray-100">Social Data:</strong> Stars given/received, following/followers relationships, chat messages.</li>
+                    <li><strong class="text-gray-900 dark:text-gray-100">Settings:</strong> Sound preferences, custom sound file paths, TTS settings, notification prefs.</li>
+                    <li><strong class="text-gray-900 dark:text-gray-100">Tokens:</strong> Push notification tokens (FCM) for sending alerts.</li>
+                    <li><strong class="text-gray-900 dark:text-gray-100">Daily Activity:</strong> Gift claim timestamps, last seen timestamps.</li>
+                </ul>
+            </section>
+
+            <section aria-labelledby="privacy-3">
+                <h2 id="privacy-3" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">3. How We Use Your Data</h2>
+                <ul class="list-disc pl-6 space-y-2 marker:text-brand-500">
+                    <li>To provide a personalized gaming and profile experience.</li>
+                    <li>To display leaderboards and player statistics.</li>
+                    <li>To enable Live Gamers Chat and social features.</li>
+                    <li>To send push notifications about stars, mentions, and game updates.</li>
+                    <li>To verify accounts and prevent abuse.</li>
+                    <li>To improve game balance and user experience.</li>
+                </ul>
+            </section>
+
+            <section aria-labelledby="privacy-4">
+                <h2 id="privacy-4" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">4. Firebase & Cloud Storage</h2>
+                <p class="mb-4">We use Firebase (by Google) for the following services:</p>
+                <ul class="list-disc pl-6 space-y-2 mb-4 marker:text-brand-500">
+                    <li><strong class="text-gray-900 dark:text-gray-100">Firebase Authentication:</strong> Secure email/password login.</li>
+                    <li><strong class="text-gray-900 dark:text-gray-100">Cloud Firestore:</strong> Real-time database for profiles, chat, stats.</li>
+                    <li><strong class="text-gray-900 dark:text-gray-100">Firebase Storage:</strong> Profile photos and media uploads.</li>
+                    <li><strong class="text-gray-900 dark:text-gray-100">Firebase Cloud Messaging (FCM):</strong> Push notifications.</li>
+                </ul>
+                <p class="bg-gray-100 dark:bg-gray-800 p-4 rounded-lg text-sm border-l-4 border-brand-500">
+                    Data stored in Firebase is governed by Google's Privacy Policy. See: 
+                    <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer" class="text-brand-600 dark:text-brand-400 hover:underline font-medium break-all">https://firebase.google.com/support/privacy</a>
+                </p>
+            </section>
+
+            <section aria-labelledby="privacy-5">
+                <h2 id="privacy-5" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">5. Data We Do NOT Collect</h2>
+                <p>We do not collect: precise GPS location data, contact lists or phone book access, device identifiers for third-party advertising, browsing history outside the App, biometric data, or payment information.</p>
+            </section>
+
+            <section aria-labelledby="privacy-6">
+                <h2 id="privacy-6" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">6. Permissions Used</h2>
+                <ul class="list-disc pl-6 space-y-2 marker:text-brand-500">
+                    <li><strong class="text-gray-900 dark:text-gray-100">Internet:</strong> Required for Firebase, chat, and online features.</li>
+                    <li><strong class="text-gray-900 dark:text-gray-100">Storage/Media:</strong> Used to upload custom sounds and profile photos.</li>
+                    <li><strong class="text-gray-900 dark:text-gray-100">Microphone:</strong> Optional — only if enabled for voice-related features.</li>
+                    <li><strong class="text-gray-900 dark:text-gray-100">Vibration:</strong> Used for in-game haptic feedback only.</li>
+                    <li><strong class="text-gray-900 dark:text-gray-100">Notifications:</strong> For receiving in-app push notifications.</li>
+                </ul>
+            </section>
+
+            <section aria-labelledby="privacy-7">
+                <h2 id="privacy-7" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">7. Custom Sound Data</h2>
+                <p>When users upload custom sounds for game events, the file paths are stored locally on the device and referenced in settings. We <strong>do not</strong> upload or transmit custom sound files to our servers. Custom sound files remain entirely on the user's device.</p>
+            </section>
+
+            <section aria-labelledby="privacy-8">
+                <h2 id="privacy-8" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">8. Chat & Social Data</h2>
+                <p>Live Chat messages are stored in Firebase Firestore. Messages can be deleted by the sender, admins, or developers. Emoji reactions and message metadata are also stored. Star/following relationships are stored to power social features. Unfollow actions generate notifications stored in Firestore.</p>
+            </section>
+
+            <section aria-labelledby="privacy-9">
+                <h2 id="privacy-9" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">9. Data Retention</h2>
+                <p>Account and profile data is retained as long as your account is active. Chat messages may be deleted by admins at any time. Game statistics are retained indefinitely unless the account is removed.</p>
+            </section>
+
+            <section aria-labelledby="privacy-10">
+                <h2 id="privacy-10" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">10. Children's Privacy</h2>
+                <p>VI Sweets is intended for users aged 13 and above. We do not knowingly collect personal information from children under 13. The App does not contain third-party advertising networks. Parents or guardians should supervise young users of the App.</p>
+            </section>
+
+            <section aria-labelledby="privacy-11">
+                <h2 id="privacy-11" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">11. Your Rights</h2>
+                <p class="mb-4">You have the right to:</p>
+                <ul class="list-disc pl-6 space-y-2 mb-4 marker:text-brand-500">
+                    <li>Access the personal data we hold about you.</li>
+                    <li>Request correction of inaccurate profile information.</li>
+                    <li>Request deletion of your account and associated data.</li>
+                    <li>Opt out of push notifications via device settings.</li>
+                </ul>
+                <p>To exercise these rights, please submit a request through the App's settings menu.</p>
+            </section>
+
+            <section aria-labelledby="privacy-12">
+                <h2 id="privacy-12" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">12. Third-Party Services</h2>
+                <p class="mb-4">This App integrates the following services:</p>
+                <ul class="list-disc pl-6 space-y-2 mb-4 marker:text-brand-500">
+                    <li><strong class="text-gray-900 dark:text-gray-100">Firebase (Google):</strong> Authentication, database, storage, notifications.</li>
+                    <li><strong class="text-gray-900 dark:text-gray-100">flutter_tts:</strong> Text-to-speech (no data transmitted externally).</li>
+                    <li><strong class="text-gray-900 dark:text-gray-100">audioplayers:</strong> Local and device file audio playback.</li>
+                    <li><strong class="text-gray-900 dark:text-gray-100">share_plus:</strong> System share sheet for sharing profile info.</li>
+                </ul>
+                <p>Each third-party service has its own privacy policy.</p>
+            </section>
+
+            <section aria-labelledby="privacy-13">
+                <h2 id="privacy-13" class="text-2xl font-bold text-brand-700 dark:text-brand-500 mb-4 border-b border-gray-200 dark:border-gray-800 pb-2">13. Changes to This Policy</h2>
+                <p>We may update this Privacy Policy periodically. The "Last Updated" date at the top will always reflect the most recent revision. Significant changes will be notified via in-app push notification.</p>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white dark:bg-gray-950 border-t border-gray-200 dark:border-gray-800 py-8 mt-auto">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <p class="text-gray-500 dark:text-gray-400 text-sm">&copy; <span id="currentYear"></span> VI Sweets. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Theme Setup
+        const htmlElement = document.documentElement;
+        function applyTheme(isDark) {
+            isDark ? htmlElement.classList.add('dark') : htmlElement.classList.remove('dark');
+            localStorage.setItem('color-theme', isDark ? 'dark' : 'light');
+        }
+        if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) { applyTheme(true); } else { applyTheme(false); }
+        document.getElementById('themeToggle').addEventListener('click', () => applyTheme(!htmlElement.classList.contains('dark')));
+
+        // Dynamic Timezone Date & Year
+        document.addEventListener('DOMContentLoaded', () => {
+            const fixedPublishDateUTC = new Date('2026-05-24T12:00:00Z');
+            try {
+                const formatter = new Intl.DateTimeFormat(undefined, { year: 'numeric', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
+                document.getElementById('dynamicDate').textContent = formatter.format(fixedPublishDateUTC);
+            } catch (error) { document.getElementById('dynamicDate').textContent = fixedPublishDateUTC.toLocaleString(); }
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+</html>
+
+
+```
